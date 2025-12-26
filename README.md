@@ -94,7 +94,3 @@ Built for modern recruiters, it combines advanced LLMs with **RAG (Retrieval-Aug
 
 ---
 
-## 📧 Contact & Submission
-- **Project Type**: Senior AI Engineering Assessment
-- **Author**: [Your Name/Handle]
-- **Version**: 1.0.0
