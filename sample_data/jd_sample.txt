@@ -1,0 +1,21 @@
+JOB TITLE: Senior Backend Developer
+LOCATION: Remote / Hybrid
+COMPANY: FinTech Corp
+
+ABOUT THE ROLE
+We are looking for a Senior Backend Developer to join our core infrastructure team. You will be responsible for building high-performance APIs and managing our cloud infrastructure.
+
+RESPONSIBILITIES
+- Design and develop RESTful APIs using Node.js and Express.
+- Optimize database queries for PostgreSQL and manage schema migrations.
+- Deploy and manage containerized applications using Docker and Kubernetes.
+- Collaborate with frontend teams to integrate APIs with React applications.
+- Write clean, testable code using TypeScript.
+
+REQUIREMENTS
+- 5+ years of experience in backend development.
+- Strong proficiency in Node.js, TypeScript, and SQL (PostgreSQL preferred).
+- Experience with AWS cloud services (Lambda, S3, RDS).
+- Knowledge of containerization (Docker) and orchestration (Kubernetes) is a huge plus.
+- Experience with financial systems or payment gateways is desirable.
+- Bachelor's degree in Computer Science or related field.

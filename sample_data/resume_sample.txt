@@ -1,0 +1,30 @@
+ALEX MERCER
+Full Stack Developer
+San Francisco, CA | alex.mercer@email.com | linkedin.com/in/alexmercer
+
+PROFESSIONAL SUMMARY
+Highly skilled Full Stack Engineer with 6 years of experience building scalable web applications. Proficient in the MERN stack (MongoDB, Express, React, Node.js) and cloud infrastructure. Proven track record of leading backend architecture migration and improving system performance by 40%.
+
+TECHNICAL SKILLS
+- Languages: JavaScript (ES6+), TypeScript, Python, SQL
+- Frontend: React.js, Redux, Tailwind CSS, Next.js
+- Backend: Node.js, Express.js, NestJS, GraphQL
+- Database: PostgreSQL, MongoDB, Redis
+- DevOps: AWS (EC2, S3, Lambda), Docker, Kubernetes, CI/CD (GitHub Actions)
+
+PROFESSIONAL EXPERIENCE
+
+Senior Backend Engineer | TechFlow Solutions | 2021 – Present
+- Architected and built a microservices-based payment processing system handling $50M+ in annual transactions using Node.js and PostgreSQL.
+- Migrated legacy monolith to serverless architecture (AWS Lambda), reducing infrastructure costs by 30%.
+- Mentored 3 junior developers and introduced strict code review standards using TypeScript.
+- Implemented Redis caching strategy that reduced API latency by 200ms.
+
+Software Engineer | Creative Web Agency | 2018 – 2021
+- Developed 15+ client websites using React and Gatsby.
+- Built a custom CMS using Node.js and MongoDB.
+- Integrated Stripe and PayPal APIs for e-commerce clients.
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of California, Berkeley | 2014 – 2018
