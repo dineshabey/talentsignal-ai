@@ -88,6 +88,30 @@ Built for modern recruiters, it combines advanced LLMs with **RAG (Retrieval-Aug
 
 ---
 
+## 🎬 Demo
+
+- **Watch the project demo:** https://www.youtube.com/watch?v=cu18eKZqKtk
+
+- **Screenshots:**
+
+![Screenshot 1](assets/img_1.jpg)
+
+![Screenshot 2](assets/img_2.jpg)
+
+![Screenshot 3](assets/img_3.jpg)
+
+![Screenshot 4](assets/img_4.jpg)
+
+---
+
+## 🔁 RAG Pipeline (Diagram)
+
+Below is the RAG pipeline diagram showing how documents flow from ingestion to answers with sources.
+
+![RAG Pipeline Diagram](assets/rag_pipeline.svg)
+
+---
+
 ## 🛡️ Privacy & Security
 - **No Backend**: All document processing happens directly in your browser.
 - **Direct API Call**: Documents are analyzed via direct calls to the Google Gemini API, ensuring no persistent storage of resumes on third-party servers outside of the inference task.
